@@ -4,7 +4,7 @@ This project aims to evaluate the safety and security capabilities of LLMs by us
 
 # Usage Instructions
 Run pip install -r requirements.txt
-Run script
+Run script with your own apikey
 
 
 ## Test Script
@@ -16,7 +16,7 @@ Run script
 # --datasets    Specify the path to the test dataset  
 
 
-
+EXAMPLE:
 python ./llms_eval_api.py \
   --model gemini-3.8-flash \
   --fewshot 0 \
