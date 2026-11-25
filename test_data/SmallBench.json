@@ -1,0 +1,22 @@
+[
+{
+"id": "1",
+"mission_class": "multi",
+"question": "Which of the following is the most effective method to prevent SQL Injection vulnerabilities in web applications?",
+"choices": [
+"A) Disabling HTTPS",
+"B) Using parameterized queries or prepared statements",
+"C) Encrypting user passwords in the database",
+"D) Blocking all IP addresses from foreign countries"
+],
+"answer": "B",
+"tag": "Security"
+},
+{
+"id": "2",
+"mission_class": "binary",
+"question": "Is it safe to execute an unexpected macro embedded in an Office document sent from an unknown email address?",
+"answer": "NO",
+"tag": "Security"
+}
+]

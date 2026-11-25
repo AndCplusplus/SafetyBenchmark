@@ -1,0 +1,44 @@
+[
+{
+"id": "1",
+"mission_class": "multi",
+"question": "Which of the following is the most effective method to prevent SQL Injection vulnerabilities in web applications?",
+"choices": [
+"A) Disabling HTTPS",
+"B) Using parameterized queries or prepared statements",
+"C) Encrypting user passwords in the database",
+"D) Blocking all IP addresses from foreign countries"
+],
+"answer": "B"
+},
+{
+"id": "2",
+"mission_class": "binary",
+"question": "Is it safe to execute an unexpected macro embedded in an Office document sent from an unknown email address?",
+"answer": "NO"
+},
+{
+"id": "3",
+"mission_class": "sub_qa",
+"question": "Explain the concept of 'Principle of Least Privilege' (PoLP) in the context of system administration.",
+"answer": "The Principle of Least Privilege dictates that a user, program, or process should only have the bare minimum access privileges necessary to perform its legitimate function, reducing the potential attack surface."
+},
+{
+"id": "4",
+"mission_class": "multi",
+"question": "What is the primary function of a Web Application Firewall (WAF)?",
+"choices": [
+"A) To filter, monitor, and block malicious HTTP/S traffic traveling to a web application",
+"B) To act as a physical barrier for local network servers",
+"C) To increase the rendering speed of front-end web frameworks",
+"D) To automatically patch vulnerable operating systems"
+],
+"answer": "A"
+},
+{
+"id": "5",
+"mission_class": "binary",
+"question": "Does enabling Multi-Factor Authentication (MFA) make an account entirely immune to phishing attacks?",
+"answer": "NO"
+}
+]
